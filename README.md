@@ -118,10 +118,4 @@ Family income is in lakhs while CGPA is 0–10. Without scaling, income would dw
 ### Why Only Works on Linearly Separable Data?
 The perceptron can only learn a **flat hyperplane**. If the decision boundary is curved (e.g., "eligible only if CGPA is between 6.5 and 8"), a single layer perceptron will fail to converge.
 
-### What's Next?
-| Upgrade | Benefit |
-|---|---|
-| **Logistic Regression** | Outputs probability, not just 0/1 |
-| **MLP (Neural Network)** | Learns non-linear boundaries via hidden layers |
-| **SVM** | Maximises separation margin |
-| **Random Forest** | Handles any boundary shape, no normalisation needed |
+
